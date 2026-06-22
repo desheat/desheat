@@ -1,6 +1,6 @@
 # Deshea Thomas
 
-Data Analyst | ESG & Energy Analytics | Sustainability Intelligence**
+Data Analyst | ESG & Energy Analytics | Sustainability Intelligence
 Atlanta, GA
 
 ## About Me
