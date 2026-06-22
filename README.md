@@ -1,20 +1,20 @@
 # Deshea Thomas
 
-MS Data Science Student | Data Analytics | Risk & ESG Analytics  
+Data Analyst | ESG & Energy Analytics | Sustainability Intelligence**
 Atlanta, GA
 
 ## About Me
-Graduate student pursuing a Master of Science in Data Science with experience analyzing complex medical and legal datasets in a litigation environment. Interested in applying analytical thinking and data-driven insights to areas such as energy infrastructure, cybersecurity risk modeling, ESG analytics, and operational risk.
+Data professional with a Master of Science in Data Science and a background in legal compliance and regulatory documentation. Passionate about sustainability, clean energy, and environmental impact. Applying analytical skills to energy 
+infrastructure, ESG reporting, grid resilience, and sustainability data. Pursuing LEED Green Associate certification.
 
 ## Technical Skills
-Python  
-SQL  
-Excel  
-Data Visualization  
-Risk Analysis  
-Data Analytics 
+- Python (Pandas, NumPy, Matplotlib)
+- SQL | Excel | Tableau
+- Data Visualization
+- Risk & ESG Analysis
+- Regulatory Compliance
 
 ## Current Project
-Smart Grid Cyber Risk Assessment and Simulation Model
+Smart Grid Cyber Risk & Resilience Analysis
 
-This project develops a cybersecurity risk assessment and simulation model for smart grid infrastructure to analyze vulnerabilities and evaluate resilience in energy systems.
+Python-based risk scoring model evaluating vulnerabilities across smart grid infrastructure — control systems, communication networks, renewable energy sources, and smart meters. Quantifies risk using Likelihood, Operational Impact, and ESG Impact scoring to support grid resilience and sustainability planning.
