@@ -1,20 +1,20 @@
 # Deshea Thomas
 
-Data Analyst | ESG & Energy Analytics | Sustainability Intelligence
+**Commercial Real Estate Development | Project Coordination & Research**  
 Atlanta, GA
 
 ## About Me
-Data professional with a Master of Science in Data Science and a background in legal compliance and regulatory documentation. Passionate about sustainability, clean energy, and environmental impact. Applying analytical skills to energy 
-infrastructure, ESG reporting, grid resilience, and sustainability data. Pursuing LEED Green Associate certification.
 
-## Technical Skills
-- Python (Pandas, NumPy, Matplotlib)
-- SQL | Excel | Tableau
-- Data Visualization
-- Risk & ESG Analysis
-- Regulatory Compliance
+I’m pursuing commercial real estate roles where I can support development teams through research, project coordination, and clear documentation. Over five years as a paralegal, I’ve managed detailed records, tracked deadlines, and pulled together information that others needed to make decisions. My master’s in data science gave me additional tools to organize, analyze, and communicate that information.
 
-## Current Project
-Smart Grid Cyber Risk & Resilience Analysis
+I’m especially interested in site selection, land research, and the work that goes into evaluating a property before a project moves forward.
 
-Python-based risk scoring model evaluating vulnerabilities across smart grid infrastructure — control systems, communication networks, renewable energy sources, and smart meters. Quantifies risk using Likelihood, Operational Impact, and ESG Impact scoring to support grid resilience and sustainability planning.
+## Featured Project
+
+### [Smart Grid Cyber Risk Assessment](https://github.com/desheat/smart-grid-cyber-risk-simulation)
+
+I built a Python notebook that scores and ranks 10 hypothetical risks across five smart-grid components. It shows how I set up a consistent scoring method and use a chart to communicate which risks warrant a closer look.
+
+## Skills
+
+Research and documentation · Deadline tracking · Excel · Python (pandas, Matplotlib) · SQL · Tableau
